@@ -16,14 +16,20 @@ Historically, “systemic racism” has been used less in coverage about other r
 With the increased coverage on race and the BLM movement, mentions of “systemic racism” in articles about all four racial and ethnic groups (Black/African American, Latino/Hispanic, Indigenous, and Asian) increased dramatically in 2020. For example, “institutionalized racism” was used to <a href="https://www.nytimes.com/2021/03/18/us/politics/asian-politicians-racism.html"><u>describe</u></a> discrimination against Asians during the COVID-19 pandemic. If we stop the timeline in 2020, it would look as if “systemic racism” had broken through as a permanent feature of public discourse. 
 
 
-<p class="aligncenter">
- <img src="/assets/images/SystemicBar.jpg" alt="" class="graph-image">
- </p>
- <style>
+<style>
 .aligncenter {
     text-align: center;
 }
+.graph-image {
+    max-width: 100%;
+    width: 600px;
+    height: auto;
+}
 </style>
+
+<p class="aligncenter">
+  <img src="/assets/images/SystemicBar.jpg" alt="" class="graph-image">
+</p>
 
 However, the following years show that what seemed to be a definitive turning point was not one at all. In fact, comparing the use of “systemic racism” in 2024 to 2019 shows little difference in both the number of articles and to which groups it was applied. This similarity suggests that the media’s coverage in 2020-2023 was the beginning and end of the term’s time in the cultural zeitgeist.
 
