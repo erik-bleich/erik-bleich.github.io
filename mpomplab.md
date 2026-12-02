@@ -38,6 +38,8 @@ title: The Lab
     <dt>
     <h3>Former student members of the lab include:</h3>
     <ul>
+    <li>YiJun Kim, 2026</li>
+    <li>Daniza Tazabekova, 2026</li>
     <li>Ting Cui, 2025.5</li>
     <li>Andrey Cao, 2025</li>
     <li>Abby Ward, 2025</li>    
