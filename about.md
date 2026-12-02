@@ -52,13 +52,7 @@ title: About Us
     <img class="bio-img" src="/assets/images/bio-pics/janairo.jpg" alt="" height="300px" width="300px"/>
     <p class="bio-text">Evangelise (Eva) Janairo, Middlebury College ’28, is a Psychology major from Newton, Massachusetts. She joined the lab Spring of 2025 and is interested in studying media portrayals of racial minorities and stereotypes. </p>
   
-      <!-- <div style="margin-top:215px"> </div> -->
 
-    <h3 class="name-header">YiJun Kim</h3>
-    <img class="bio-img" src="/assets/images/bio-pics/kim.png" alt="" height="300px" width="300px"/>
-    <p class="bio-text">YiJun Kim, Middlebury College ’26, is a Political Science and Statistics double major from Las Vegas, Nevada. She joined the lab Fall 2024 and is interested studying media portrayals of Asian Americans and mental illnesses. </p>
-
-  
       <!-- <div style="margin-top:215px"> </div> -->
 
     <h3 class="name-header">Tamaki Nakajima</h3>
@@ -66,11 +60,6 @@ title: About Us
     <p class="bio-text">Tamaki Nakajima, Middlebury College ’29, is an undeclared prospective Molecular Biology & Biochemistry major from Tokyo, Japan. She joined the lab Spring of 2026 and is interested in data visualizations and studying the portrayals of science and health related fields in media. </p>
 
 
-    <!-- <div style="margin-top:215px"> </div> -->
-
-    <h3 class="name-header">Daniza Tazabekova</h3>
-    <img class="bio-img" src="/assets/images/bio-pics/tazabekova.png" alt="" height="300px" width="300px"/>
-    <p class="bio-text">Daniza Tazabekova, Middlebury College ’26, is a political science major from Brooklyn, New York. She joined the lab in Fall 2024 and is interested in data visualization and studying media portrayals of racial minorities and American political institutions. </p>
 
 
 
