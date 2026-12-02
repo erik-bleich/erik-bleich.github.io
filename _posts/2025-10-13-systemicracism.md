@@ -22,7 +22,7 @@ With the increased coverage on race and the BLM movement, mentions of “systemi
 }
 .graph-image {
     max-width: 100%;
-    width: 600px;
+    width: 1000px;
     height: auto;
 }
 </style>
